@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Agent 群聊</title><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script><script src="./market.js" defer></script><script src="./markdown.js" defer></script></head>
+<body>
+<div class="workspace-content">
+  <aside class="project-sidebar" id="project-sidebar" aria-label="工作区侧栏">
+    <div class="sidebar-header">
+      <button class="brand" id="home" type="button" title="返回项目"><span class="brand-mark" aria-hidden="true">✦</span><span>Agent 群聊</span></button>
+    </div>
+    <div class="sidebar-scroll">
+      <div class="sidebar-section"><span>项目</span><button type="button" class="small-add" id="sidebar-new-project" aria-label="新建项目" title="新建项目">+</button></div>
+      <nav id="sidebar-project-list" aria-label="项目列表"></nav>
+    </div>
+    <div class="sidebar-bottom">
+      <button id="sidebar-management" class="sidebar-settings-link" type="button"><span class="resource-icon" aria-hidden="true"></span>工作区管理</button>
+      <button id="sidebar-update" class="sidebar-settings-link" type="button"><span aria-hidden="true">↻</span>检查更新</button>
+    </div>
+  </aside>
+  <main><header id="header"></header><div id="error" role="alert" hidden></div><section id="content"></section></main>
+</div>
+<dialog id="editor" aria-labelledby="edit-title"><form id="edit-form"><div class="drawer-title"><h2 id="edit-title"></h2><button type="button" class="icon-button" id="close-editor" aria-label="关闭">×</button></div><div id="fields"></div><p id="edit-error" role="alert" hidden></p><footer><button type="button" id="cancel">取消</button><button type="submit" class="primary">保存</button></footer></form></dialog>
+<dialog id="market-dialog" aria-labelledby="market-dialog-title"></dialog>
+<dialog id="artifact-dialog" aria-labelledby="artifact-dialog-title"></dialog>
+<dialog id="chat-member-dialog" aria-labelledby="chat-member-title"></dialog>
+<dialog id="topology-dialog" aria-labelledby="topology-dialog-title"></dialog>
+<dialog id="update-dialog" aria-labelledby="update-title"></dialog>
+</body></html>

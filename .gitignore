@@ -1,0 +1,14 @@
+/src-tauri/target/
+/src-tauri/gen/
+/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+/workspace.json
+/market-data/
+/artifacts/
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx

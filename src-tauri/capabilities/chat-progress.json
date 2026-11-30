@@ -1,0 +1,6 @@
+{
+  "identifier": "chat-progress",
+  "description": "Allow the main window to subscribe to local task progress.",
+  "windows": ["main"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}
