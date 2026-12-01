@@ -46,7 +46,7 @@
 
 ## 快速开始
 
-当前主要面向 Windows。准备 Rust MSVC 工具链、Visual Studio C++ Build Tools、WebView2，以及支持 `headless --json` 的 DeepSeekHarness。默认通过 PATH 查找 DSH，也可以将 `AGENT_CHAT_DSH_ENTRY` 指向本机 DSH 的 Node.js 入口。
+准备 Rust MSVC 工具链、Visual Studio C++ Build Tools、WebView2，以及支持 `headless --json` 的 DeepSeekHarness。默认通过 PATH 查找 DSH，也可以将 `AGENT_CHAT_DSH_ENTRY` 指向本机 DSH 的 Node.js 入口。
 
 ```powershell
 cargo run --manifest-path src-tauri/Cargo.toml
